@@ -40,4 +40,9 @@ Here are some ideas to get you started:
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
 - ⚡ Fun fact: ...
+
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=decrevi&mode=weekly)](https://git.io/streak-stats)
+https://docs.github.com/en/rest/metrics/statistics?apiVersion=2022-11-28
+
 -->
