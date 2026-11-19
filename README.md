@@ -1,16 +1,12 @@
-## Hi there 👋
+# Hi, I'm Jose Figueroa, Ph.D. 👋
 
-# Hi, I'm Jose Figueroa 👋
+**Bioinformatician & Computational Biologist** | Building scalable pipelines for functional genomics, metagenomics, and viral ecology.
 
-## About Me
+[![Ph.D.](https://img.shields.io/badge/Ph.D.-Bioinformatics%20%26%20Computational%20Biology-005035?style=flat-square)](https://github.com/decrevi)
+[![UNC Charlotte](https://img.shields.io/badge/UNC%20Charlotte-Alumnus-B3A369?style=flat-square)](https://www.charlotte.edu/)
+[![Open to Work](https://img.shields.io/badge/Status-Open%20to%20Opportunities-2ea44f?style=flat-square)](#get-in-touch)
 
-I'm a **PhD Candidate in the Bioinformatics program at UNC Charlotte** with a strong background in computing and data-driven biology.
-
-My academic path includes:
-- **B.S. in Computer Science**, concentration in Bioinformatics — UNC Charlotte
-  - **Minor in Mathematics**
-- **M.S. in Bioinformatics** — UNC Charlotte
-- **PhD Candidate, Bioinformatics** — UNC Charlotte
+💼 **Open to:** Computational Biology, Bioinformatics Scientist, and Research Software Engineering roles
 
 ## Why Bioinformatics?
 
@@ -22,6 +18,14 @@ I chose to enter the field of bioinformatics because it allows me to combine my 
 - Genomics and biological data analysis
 - Algorithm design for biological problems
 - Scientific computing
+
+## Background
+
+I combine a formal background in computer science with doctoral training in bioinformatics and computational biology to build fast, reproducible software for complex biological data.
+
+- **Ph.D. in Bioinformatics and Computational Biology** — UNC Charlotte (2026)
+- **M.S. in Bioinformatics** — UNC Charlotte
+- **B.S. in Computer Science** *(Concentration in Bioinformatics, Minor in Mathematics)* — UNC Charlotte
 
 ---
 
